@@ -9,7 +9,7 @@ count: false
 .p40[![Battery Pack Logo](./images/battery-pack-logo.png)]
 
 .me[.grey[*by* **Nicholas Matsakis**]]
-.left[.citation[View slides at `https://nikomatsakis.github.io/rcn-july-2027/`]]
+.left[.citation[View slides at `https://nikomatsakis.github.io/rcn-july-2026/`]]
 
 ---
 
